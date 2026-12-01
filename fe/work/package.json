@@ -16,7 +16,7 @@
     "build:android:release": "node scripts/build-android.mjs release"
   },
   "dependencies": {
-    "@capacitor/android": "8.6.0",
+    "@capacitor/android": "8.6.3",
     "@capacitor/core": "8.6.0"
   },
   "devDependencies": {
